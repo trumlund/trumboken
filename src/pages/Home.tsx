@@ -428,12 +428,12 @@ export default function Home() {
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/trummis-live-luis-quintero.webp"
+            src="/images/trummis-live-samuel-regan-asante.webp"
             alt=""
             loading="lazy"
-            className="w-full h-full object-cover object-[60%_47%]"
+            className="w-full h-full object-cover object-[50%_55%]"
           />
-          <div className="absolute inset-0 bg-neutral-950/60" />
+          <div className="absolute inset-0 bg-neutral-950/45" />
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto">
