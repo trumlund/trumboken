@@ -428,9 +428,10 @@ export default function Home() {
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/drummer_live_concert_show_1781468702406.jpg" 
-            alt="CTA Background" 
-            className="w-full h-full object-cover"
+            src="/images/trummis-live-luis-quintero.webp"
+            alt=""
+            loading="lazy"
+            className="w-full h-full object-cover object-[60%_47%]"
           />
           <div className="absolute inset-0 bg-neutral-950/60" />
         </div>
