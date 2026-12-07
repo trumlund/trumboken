@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import { useState } from "react";
-import { Play, BookOpen, Star, ChevronRight, Drum, CheckCircle2, Volume2, Plus, Instagram, Facebook, Youtube } from "lucide-react";
+import { Play, BookOpen, Star, ChevronRight, CheckCircle2, Volume2, Plus, Instagram, Facebook, Youtube } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { BOOKS } from "../constants/books";
@@ -111,15 +111,12 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/30 border border-brand/50 text-white text-xs font-bold uppercase tracking-wider mb-8 backdrop-blur-md">
-              <Drum size={14} className="text-brand" /> Sveriges enda multimodala trumbokserie
-            </div>
             <h1 className="text-6xl lg:text-8xl font-black mb-10 leading-[0.9] text-white italic uppercase tracking-tighter">
               Lär dig spela <span className="text-brand">trumset</span>
             </h1>
             <p className="text-xl text-neutral-200 mb-10 max-w-lg leading-relaxed font-medium">
-              Trumboken är en metodisk och stimulerande bokserie som tar dig 
-              hela vägen från de första slagen till avancerat spel.
+              Trumboken är Sveriges enda multimodala trumbokserie. Den tar dig steg för steg
+              från de första slagen till avancerat spel.
             </p>
             <div className="flex flex-wrap gap-6">
               <a
