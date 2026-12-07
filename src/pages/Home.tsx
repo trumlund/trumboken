@@ -396,9 +396,9 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
               { name: "Notposten", url: "https://notposten.se/search?q=trumboken" },
+              { name: "musikskolan.se", url: "https://musikskolan.se" },
               { name: "Slagverket", url: "https://slagverket.com" },
-              { name: "Trumslagaren", url: "https://trumslagaren.se" },
-              { name: "musikskolan.se", url: "https://musikskolan.se" }
+              { name: "Trumslagaren", url: "https://trumslagaren.se" }
             ].map((retailer, i) => (
               <a 
                 key={i}
