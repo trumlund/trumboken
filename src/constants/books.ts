@@ -14,14 +14,18 @@ export const BOOKS: Book[] = [
     id: "trumboken-1",
     title: "Del 1",
     subtitle: "För nybörjare",
-    description: "En grundläggande spelbok för dig som vill börja spela trummor. Här lär du dig grunderna i teknik, kordination och notläsning genom roliga övningar och låtar.",
+    description: "En grundläggande spelbok för dig som vill börja spela trummor. Här lär du dig grunderna i teknik, koordination och notläsning genom roliga övningar och låtar.",
     price: "249 kr",
     imageUrl: "/images/Trumboken-wire-o-SNEDA-1.jpg",
     features: [
-      "Grundläggande kordination",
+      "Grundläggande koordination",
       "Lär dig notläsning",
       "Roliga spelövningar",
-      "Passar alla åldrar"
+      "Passar alla åldrar",
+      "Knep & knåp pysselsidor",
+      "Övningslåtar",
+      "Videolektioner till varje sida",
+      "Hundratals låtförslag i Spotify-spellistor"
     ],
     buyUrl: "https://www.notposten.se/sok?freetext=trumboken"
   },
@@ -36,7 +40,11 @@ export const BOOKS: Book[] = [
       "Avancerade fills",
       "Olika genrer (Rock, Pop, Funk)",
       "Fördjupad teknik",
-      "Spelförståelse"
+      "Spelförståelse",
+      "Knep & knåp pysselsidor",
+      "Övningslåtar",
+      "Videolektioner till varje sida",
+      "Hundratals låtförslag i Spotify-spellistor"
     ],
     buyUrl: "https://www.notposten.se/sok?freetext=trumboken"
   },
@@ -51,7 +59,7 @@ export const BOOKS: Book[] = [
       "Polyrytmer",
       "Udda taktarter",
       "Masterclass-nivå",
-      "Komplex kordination"
+      "Komplex koordination"
     ],
     buyUrl: "https://www.notposten.se/sok?freetext=trumboken"
   }
