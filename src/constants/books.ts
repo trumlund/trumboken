@@ -54,20 +54,5 @@ export const BOOKS: Book[] = [
       "Komplex kordination"
     ],
     buyUrl: "https://www.notposten.se/sok?freetext=trumboken"
-  },
-  {
-    id: "samlade-komp",
-    title: "Samlade komp",
-    subtitle: "Referensbok",
-    description: "En omfattande samling av de viktigaste kompen och grooven inom populärmusiken. En perfekt referens för alla trummisar.",
-    price: "229 kr",
-    imageUrl: "https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?auto=format&fit=crop&q=80&w=800",
-    features: [
-      "Över 100 olika komp",
-      "Genre-guide",
-      "Perfekt för lärare",
-      "Kompakt format"
-    ],
-    buyUrl: "https://www.notposten.se/sok?freetext=trumboken"
   }
 ];
