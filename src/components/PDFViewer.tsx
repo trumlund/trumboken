@@ -27,8 +27,8 @@ export default function PDFViewer() {
 
   const images = Array.from({ length: totalPages }, (_, i) => {
     const num = i + 1;
-    if (num === 1) return "/images/TB1-fram.jpg";
-    return `/images/${num}.jpg`;
+    if (num === 1) return "/images/TB1-fram.webp";
+    return `/images/${num}.webp`;
   });
 
   const onPage = (e: any) => {
