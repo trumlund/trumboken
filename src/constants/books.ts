@@ -37,10 +37,9 @@ export const BOOKS: Book[] = [
     price: "269 kr",
     imageUrl: "/images/Trumboken-wire-o-SNEDA-2.jpg",
     features: [
-      "Avancerade fills",
       "Genrestudier",
-      "Fördjupad teknik",
       "Spelförståelse",
+      "Passar alla åldrar",
       "Knep & knåp pysselsidor",
       "Övningslåtar",
       "Videolektioner till varje sida",
@@ -59,7 +58,10 @@ export const BOOKS: Book[] = [
       "Polyrytmer",
       "Udda taktarter",
       "Masterclass-nivå",
-      "Komplex koordination"
+      "Komplex koordination",
+      "Övningslåtar",
+      "Stilstudier",
+      "Fördjupad teknik"
     ],
     buyUrl: "https://www.notposten.se/sok?freetext=trumboken"
   }
