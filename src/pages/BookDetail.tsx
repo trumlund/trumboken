@@ -1,13 +1,16 @@
 import { useParams, Link, Navigate } from "react-router-dom";
 import { BOOKS } from "../constants/books";
 import { motion } from "motion/react";
-import { ChevronLeft, ShoppingCart, CheckCircle2, Drum, Music, BookOpen } from "lucide-react";
+import { ChevronLeft, ShoppingCart, CheckCircle2, Music } from "lucide-react";
 
 export default function BookDetail() {
   const { id } = useParams();
   const book = BOOKS.find((b) => b.id === id);
 
   if (!book) return <Navigate to="/bocker" />;
+
+  const isTrumbokenPart = book.id.startsWith("trumboken-");
+  const heading = isTrumbokenPart ? `Trumboken ${book.title.toLowerCase()}` : book.title;
 
   return (
     <div className="pt-32 pb-24 px-4 min-h-screen bg-white">
@@ -34,10 +37,12 @@ export default function BookDetail() {
 
           <div className="space-y-8">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/10 text-brand text-xs font-bold uppercase tracking-wider mb-4">
-                <Music size={14} /> Pedagogisk Spelbok
-              </div>
-              <h1 className="text-5xl font-bold mb-4">{book.title}</h1>
+              {!isTrumbokenPart && (
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/10 text-brand text-xs font-bold uppercase tracking-wider mb-4">
+                  <Music size={14} /> Pedagogisk Spelbok
+                </div>
+              )}
+              <h1 className="text-5xl font-bold mb-4">{heading}</h1>
               <p className="text-2xl font-display font-medium text-neutral-500">{book.subtitle}</p>
             </div>
 
