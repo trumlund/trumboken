@@ -52,7 +52,7 @@ export const BOOKS: Book[] = [
     id: "trumboken-3",
     title: "Del 3",
     subtitle: "Avancerad nivå",
-    description: "För dig som kommit långt och vill bemästra trumsetet. Fokus på polyrytmer, udda taktarter och sofistikerat spel.",
+    description: "För dig som vill fördjupa ditt trumspel och bemästra trumsetet. Du får utforska fler genrer, öva på polyrytmer och udda taktarter, vässa din timing och utveckla ditt musikaliska uttryck genom dynamik, frasering och artikulation. Det ger dig verktyg för ett mer nyanserat trumspel.",
     price: "289 kr",
     imageUrl: "/images/Trumboken-wire-o-SNEDA-3_1.jpg",
     features: [
