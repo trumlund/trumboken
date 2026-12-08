@@ -66,9 +66,6 @@ export default function Books() {
                 </div>
 
                 <div className="pt-6 flex flex-wrap gap-4 items-center">
-                  <div className="text-3xl font-display font-bold text-neutral-900 mr-4">
-                    {book.price}
-                  </div>
                   <Link
                     to="/#aterforsaljare"
                     className="bg-brand text-white px-8 py-4 rounded-xl font-bold hover:bg-brand-dark transition-all flex items-center gap-2 shadow-lg shadow-brand/20"
