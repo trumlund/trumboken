@@ -57,7 +57,7 @@ export const BOOKS: Book[] = [
     features: [
       "Polyrytmer",
       "Udda taktarter",
-      "Masterclass-nivå",
+      "Musikaliskt uttryck",
       "Komplex koordination",
       "Övningslåtar",
       "Stilstudier",
