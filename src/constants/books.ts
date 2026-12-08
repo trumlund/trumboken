@@ -19,7 +19,7 @@ export const BOOKS: Book[] = [
     imageUrl: "/images/Trumboken-wire-o-SNEDA-1.jpg",
     features: [
       "Grundläggande kordination",
-      "Notläsning för trummor",
+      "Lär dig notläsning",
       "Roliga spelövningar",
       "Passar alla åldrar"
     ],

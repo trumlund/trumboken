@@ -63,7 +63,7 @@ export default function BookDetail() {
                 ))}
                 <li className="flex items-start gap-2 text-sm text-neutral-600">
                   <span className="mt-1 w-1.5 h-1.5 rounded-full bg-neutral-300 flex-shrink-0" />
-                  Illustrationer & grafer
+                  Tydliga illustrationer
                 </li>
                 <li className="flex items-start gap-2 text-sm text-neutral-600">
                   <span className="mt-1 w-1.5 h-1.5 rounded-full bg-neutral-300 flex-shrink-0" />
