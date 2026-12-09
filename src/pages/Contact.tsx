@@ -27,7 +27,7 @@ export default function Contact() {
         </div>
 
         <div className="mx-auto mt-6 max-w-md rounded-3xl border border-neutral-100 bg-white p-8 text-center shadow-sm">
-          <h2 className="mb-3 text-xl font-bold">Distributör / återförsäljarkontakt:</h2>
+          <h2 className="mb-3 text-xl font-bold">Kontakt för återförsäljare</h2>
           <p className="mb-2">Notposten AB</p>
           <a
             href="https://notposten.se/"
