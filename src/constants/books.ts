@@ -16,7 +16,7 @@ export const BOOKS: Book[] = [
     subtitle: "För nybörjare",
     description: "En grundläggande spelbok för dig som vill börja spela trummor. Här lär du dig grunderna i teknik, koordination och notläsning genom roliga övningar och låtar.",
     price: "249 kr",
-    imageUrl: "/images/Trumboken-wire-o-SNEDA-1.jpg",
+    imageUrl: "/images/trumboken-del-1-wire-o.webp",
     features: [
       "Grundläggande koordination",
       "Lär dig notläsning",
@@ -35,7 +35,7 @@ export const BOOKS: Book[] = [
     subtitle: "Fortsättning",
     description: "Fortsättningsboken som tar dig vidare med andra komp, fills och olika genrer. Utveckla din spelteknik och musikalitet.",
     price: "269 kr",
-    imageUrl: "/images/Trumboken-wire-o-SNEDA-2.jpg",
+    imageUrl: "/images/trumboken-del-2-wire-o.webp",
     features: [
       "Genrestudier",
       "Spelförståelse",
@@ -53,7 +53,7 @@ export const BOOKS: Book[] = [
     subtitle: "Avancerad nivå",
     description: "För dig som vill fördjupa ditt trumspel och bemästra trumsetet. Du får utforska fler genrer, öva på polyrytmer och udda taktarter, vässa din timing och utveckla ditt musikaliska uttryck genom dynamik, frasering och artikulation. Det ger dig verktyg för ett mer nyanserat trumspel.",
     price: "289 kr",
-    imageUrl: "/images/Trumboken-wire-o-SNEDA-3_1.jpg",
+    imageUrl: "/images/trumboken-del-3-wire-o.webp",
     features: [
       "Polyrytmer",
       "Udda taktarter",
