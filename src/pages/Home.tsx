@@ -225,11 +225,11 @@ export default function Home() {
               viewport={{ once: true }}
               className="group bg-white rounded-2xl flex flex-col items-center text-center p-8 shadow-md hover:shadow-xl transition-all border border-neutral-100"
             >
-              <div className="w-full aspect-[4/3] mb-8 bg-neutral-100/50 rounded-xl overflow-hidden relative flex items-center justify-center p-4">
+              <div className="w-full aspect-square max-w-[340px] mb-8 relative flex items-center justify-center">
                 <img 
                   src={BOOKS[0].imageUrl} 
                   alt={BOOKS[0].title} 
-                  className="max-h-full object-contain group-hover:scale-105 transition-transform duration-500 drop-shadow-xl"
+                  className="h-full w-full object-contain -rotate-[7deg] group-hover:rotate-0 group-hover:scale-105 transition-transform duration-500 motion-reduce:transition-none drop-shadow-xl"
                 />
               </div>
               <h3 className="text-2xl font-bold mb-4 uppercase text-neutral-800">{BOOKS[0].title}</h3>
@@ -254,11 +254,11 @@ export default function Home() {
               viewport={{ once: true }}
               className="group bg-white rounded-2xl flex flex-col items-center text-center p-8 shadow-md hover:shadow-xl transition-all border border-neutral-100"
             >
-              <div className="w-full aspect-[4/3] mb-8 bg-neutral-100/50 rounded-xl overflow-hidden relative flex items-center justify-center p-4">
+              <div className="w-full aspect-square max-w-[340px] mb-8 relative flex items-center justify-center">
                 <img 
                   src={BOOKS[1].imageUrl} 
                   alt={BOOKS[1].title} 
-                  className="max-h-full object-contain group-hover:scale-105 transition-transform duration-500 drop-shadow-xl"
+                  className="h-full w-full object-contain rotate-[5deg] group-hover:rotate-0 group-hover:scale-105 transition-transform duration-500 motion-reduce:transition-none drop-shadow-xl"
                 />
               </div>
               <h3 className="text-2xl font-bold mb-4 uppercase text-neutral-800">{BOOKS[1].title}</h3>
@@ -283,8 +283,8 @@ export default function Home() {
               viewport={{ once: true }}
               className="group bg-white rounded-2xl flex flex-col items-center text-center p-8 shadow-md hover:shadow-xl transition-all border border-neutral-100"
             >
-              <div className="w-full aspect-[4/3] mb-8 bg-neutral-100/50 rounded-xl overflow-hidden relative flex items-center justify-center p-4">
-                <div className="absolute inset-0 z-10 flex items-center justify-center bg-white/40 backdrop-blur-[1px]">
+              <div className="w-full aspect-square max-w-[340px] mb-8 relative flex items-center justify-center">
+                <div className="absolute inset-0 z-10 flex items-center justify-center pointer-events-none">
                   <div className="bg-white/90 px-6 py-2 shadow-sm border border-neutral-200">
                     <span className="text-neutral-900 font-bold italic uppercase tracking-wider text-sm">Utgivning kommer!</span>
                   </div>
@@ -292,7 +292,7 @@ export default function Home() {
                 <img 
                   src={BOOKS[2].imageUrl} 
                   alt={BOOKS[2].title} 
-                  className="max-h-full object-contain group-hover:scale-105 transition-transform duration-500 opacity-50 grayscale-[0.5]"
+                  className="h-full w-full object-contain -rotate-[4deg] group-hover:rotate-0 group-hover:scale-105 transition-transform duration-500 motion-reduce:transition-none opacity-50 grayscale-[0.5]"
                 />
               </div>
               <h3 className="text-2xl font-bold mb-4 uppercase text-neutral-800">{BOOKS[2].title}</h3>
